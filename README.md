@@ -1,9 +1,9 @@
 # Portfolio - Marc Oliver Junker
 
-**Mobile Developer** - [design-code.eu](https://design-code.eu) - Soest, NRW, Germany
+**Founder & Owner of [design-code.eu](https://design-code.eu)** - Mobile Developer - Soest, NRW, Germany
 
-This portfolio summarizes my app development education, skills, and professional focus.  
-Dieses Portfolio fasst meine Ausbildung, Kenntnisse und fachlichen Schwerpunkte in der App-Entwicklung zusammen.
+This portfolio summarizes my app development education, skills, and professional focus as founder and owner of design-code.eu.  
+Dieses Portfolio fasst meine Ausbildung, Kenntnisse und fachlichen Schwerpunkte als Gruender und Inhaber von design-code.eu zusammen.
 
 > Project repositories remain private. This repository contains portfolio documentation only.
 
@@ -108,6 +108,7 @@ Dieses Portfolio fasst meine Ausbildung, Kenntnisse und fachlichen Schwerpunkte 
 
 ## Professional Focus
 
+- Founder and owner of design-code.eu
 - Native iOS and Android development
 - Modern Android development with Kotlin and Jetpack Compose
 - SwiftUI-based iOS development
